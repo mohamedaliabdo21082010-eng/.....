@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXORA — Time, refined to its essence.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <h1 class="loader-logo">N E X O R A</h1>
+      <div class="loader-line"></div>
+      <p class="loader-sub">GENÈVE</p>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#hero" class="nav-logo">NEXORA</a>
+    <nav class="nav-links">
+      <a href="#movement">MOVEMENT</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#finishing">FINISHING</a>
+      <a href="#workshop">WORKSHOP</a>
+    </nav>
+    <a href="#appointments" class="nav-cta">APPOINTMENTS</a>
+  </header>
+
+  <main>
+    <!-- Hero + Disassembly -->
+    <section id="hero" class="hero">
+      <div class="hero-sticky">
+        <div class="hero-stage">
+          <div class="disassembly" id="disassembly">
+            <!-- Layered SVG watch that separates on scroll -->
+            <svg class="watch-svg" viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Case back -->
+              <g class="part part-back" data-dx="0" data-dy="90" data-rot="0">
+                <ellipse cx="200" cy="230" rx="118" ry="118" fill="#1a1510" stroke="#6b5438" stroke-width="3"/>
+                <circle cx="200" cy="230" r="40" fill="#0d0b09" stroke="#4a3a28" stroke-width="1"/>
+                <text x="200" y="235" text-anchor="middle" fill="#6b5438" font-size="9" font-family="Cormorant Garamond">NEXORA</text>
+              </g>
+              <!-- Movement -->
+              <g class="part part-movement" data-dx="-20" data-dy="50" data-rot="-8">
+                <circle cx="200" cy="230" r="100" fill="#2a2218"/>
+                <circle cx="200" cy="230" r="70" fill="none" stroke="#c9a46c" stroke-width="1.5" opacity="0.7"/>
+                <circle cx="200" cy="230" r="45" fill="none" stroke="#8a7048" stroke-width="1" opacity="0.5"/>
+                <g stroke="#c9a46c" stroke-width="1.2" fill="none" opacity="0.85">
+                  <circle cx="200" cy="180" r="12"/>
+                  <circle cx="245" cy="210" r="10"/>
+                  <circle cx="235" cy="260" r="14"/>
+                  <circle cx="165" cy="255" r="11"/>
+                  <circle cx="155" cy="200" r="9"/>
+                </g>
+                <g fill="#a07840">
+                  <circle cx="200" cy="180" r="3"/>
+                  <circle cx="245" cy="210" r="2.5"/>
+                  <circle cx="235" cy="260" r="3"/>
+                  <circle cx="165" cy="255" r="2.5"/>
+                  <circle cx="155" cy="200" r="2"/>
+                </g>
+                <g fill="#8b1a2b">
+                  <circle cx="220" cy="195" r="2.2"/>
+                  <circle cx="180" cy="220" r="2.2"/>
+                  <circle cx="210" cy="265" r="2.2"/>
+                  <circle cx="170" cy="175" r="2"/>
+                </g>
+              </g>
+              <!-- Dial -->
+              <g class="part part-dial" data-dx="0" data-dy="-10" data-rot="0">
+                <circle cx="200" cy="230" r="105" fill="#1c1a18"/>
+                <circle cx="200" cy="230" r="100" fill="#161412"/>
+                <!-- markers -->
+                <g stroke="#c9a46c" stroke-width="2.5" stroke-linecap="round">
+                  <line x1="200" y1="145" x2="200" y2="158"/>
+                  <line x1="200" y1="302" x2="200" y2="315"/>
+                  <line x1="115" y1="230" x2="128" y2="230"/>
+                  <line x1="272" y1="230" x2="285" y2="230"/>
+                  <line x1="157" y1="157" x2="166" y2="166" stroke-width="2"/>
+                  <line x1="243" y1="157" x2="234" y2="166" stroke-width="2"/>
+                  <line x1="157" y1="303" x2="166" y2="294" stroke-width="2"/>
+                  <line x1="243" y1="303" x2="234" y2="294" stroke-width="2"/>
+                </g>
+                <circle cx="200" cy="230" r="4" fill="#c9a46c"/>
+              </g>
+              <!-- Hands -->
+              <g class="part part-hands" data-dx="35" data-dy="-55" data-rot="15">
+                <line x1="200" y1="230" x2="200" y2="155" stroke="#d4b07a" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="200" y1="230" x2="255" y2="210" stroke="#d4b07a" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="200" cy="230" r="5" fill="#c9a46c"/>
+                <circle cx="200" cy="230" r="2" fill="#1a1510"/>
+              </g>
+              <!-- Crystal / bezel -->
+              <g class="part part-crystal" data-dx="0" data-dy="-70" data-rot="0">
+                <circle cx="200" cy="230" r="112" fill="none" stroke="#8a7050" stroke-width="6"/>
+                <circle cx="200" cy="230" r="108" fill="none" stroke="#c9a46c" stroke-width="1.5" opacity="0.4"/>
+                <ellipse cx="175" cy="195" rx="35" ry="20" fill="#ffffff" opacity="0.04"/>
+              </g>
+              <!-- Case outer -->
+              <g class="part part-case" data-dx="-40" data-dy="-20" data-rot="-6">
+                <circle cx="200" cy="230" r="120" fill="none" stroke="#b89560" stroke-width="10"/>
+                <circle cx="200" cy="230" r="126" fill="none" stroke="#6b5438" stroke-width="2"/>
+                <!-- lugs hint -->
+                <rect x="185" y="98" width="30" height="18" rx="3" fill="#8a7048"/>
+                <rect x="185" y="344" width="30" height="18" rx="3" fill="#8a7048"/>
+              </g>
+              <!-- Crown -->
+              <g class="part part-crown" data-dx="80" data-dy="10" data-rot="25">
+                <rect x="318" y="218" width="22" height="24" rx="4" fill="#c9a46c"/>
+                <g stroke="#8a7048" stroke-width="1">
+                  <line x1="322" y1="220" x2="322" y2="240"/>
+                  <line x1="326" y1="220" x2="326" y2="240"/>
+                  <line x1="330" y1="220" x2="330" y2="240"/>
+                  <line x1="334" y1="220" x2="334" y2="240"/>
+                </g>
+              </g>
+            </svg>
+            <img class="hero-photo" id="heroPhoto" src="images/hero_watch.jpg" alt="NEXORA dress watch" />
+          </div>
+          <div class="hero-copy" id="heroCopy">
+            <h1 class="hero-title">NEXORA</h1>
+            <p class="hero-tagline">Time, refined to its essence.</p>
+            <a href="#collection" class="text-link">VIEW COLLECTION</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro quote -->
+    <section class="quote-section">
+      <p class="eyebrow">GENEVA ATELIER</p>
+      <h2 class="quote-text">
+        Built without complication<br />
+        for its own sake—only<br />
+        <em>measured precision</em> and<br />
+        lasting form remain.
+      </h2>
+    </section>
+
+    <!-- Movement -->
+    <section id="movement" class="movement">
+      <div class="movement-visual">
+        <img src="images/movement.jpg" alt="Caliber NX-01 movement" />
+      </div>
+      <div class="movement-content">
+        <div class="spec-block">
+          <span class="spec-num">01</span>
+          <span class="spec-label">SINGLE WATCHMAKER</span>
+          <h3>Hand-assembled</h3>
+          <p>Each Caliber NX-01 movement is built, adjusted, and cased by one watchmaker from the first screw to final timing.</p>
+        </div>
+        <div class="spec-block">
+          <span class="spec-num">02</span>
+          <span class="spec-label">POWER RESERVE</span>
+          <h3>72 hour reserve</h3>
+          <p>Twin mainspring barrels deliver steady torque across three full days off the wrist.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection -->
+    <section id="collection" class="collection">
+      <div class="section-header">
+        <span class="eyebrow">COLLECTION</span>
+        <h2>Three mechanical references.</h2>
+        <p class="section-aside">Numbered individually at our Rue du Rhône workshop. Allocated by private appointment.</p>
+      </div>
+      <div class="collection-grid">
+        <article class="product-card" data-product="1">
+          <div class="product-img">
+            <img src="images/watch1.jpg" alt="NEXORA I — Dress" />
+          </div>
+          <div class="product-meta">
+            <div>
+              <h3>NEXORA I — Dress</h3>
+              <span class="meta-sub">MANUAL WINDING</span>
+            </div>
+            <div class="meta-right">
+              <span class="ref">REF. NX-101</span>
+              <span class="price">$43,500</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-product="2">
+          <div class="product-img">
+            <img src="images/watch2.jpg" alt="NEXORA II — Chronograph" />
+            <button class="view-btn" type="button">VIEW</button>
+          </div>
+          <div class="product-meta">
+            <div>
+              <h3>NEXORA II — Chronograph</h3>
+              <span class="meta-sub">SINGLE-PUSHER</span>
+            </div>
+            <div class="meta-right">
+              <span class="ref">REF. NX-204</span>
+              <span class="price">$62,000</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-product="3">
+          <div class="product-img">
+            <img src="images/watch3.jpg" alt="NEXORA III — Automatic" />
+          </div>
+          <div class="product-meta">
+            <div>
+              <h3>NEXORA III — Automatic</h3>
+              <span class="meta-sub">MICRO-ROTOR</span>
+            </div>
+            <div class="meta-right">
+              <span class="ref">REF. NX-309</span>
+              <span class="price">$51,000</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Finishing -->
+    <section id="finishing" class="finishing">
+      <div class="finishing-intro">
+        <span class="eyebrow">CASE &amp; DIAL FINISHING</span>
+        <h2>Work visible only<br />through a loupe.</h2>
+      </div>
+      <div class="finishing-track" id="finishTrack">
+        <article class="finish-card">
+          <span class="finish-num">01</span>
+          <span class="finish-tag">0.02 MM TOLERANCE</span>
+          <img src="images/finish_crown.jpg" alt="Fluted 18k crown" />
+          <h3>Fluted 18k Crown</h3>
+          <p>Solid 18k gold crown machined with 24 crisp flutes for clear grip when winding.</p>
+        </article>
+        <article class="finish-card">
+          <span class="finish-num">02</span>
+          <span class="finish-tag">312 COMPONENTS</span>
+          <img src="images/finish_bridges.jpg" alt="Bevelled bridges" />
+          <h3>Bevelled Bridges</h3>
+          <p>Dark ruthenium-plated bridges finished with straight-grain brushing and hand-chamfered edges.</p>
+        </article>
+        <article class="finish-card">
+          <span class="finish-num">03</span>
+          <span class="finish-tag">28,800 VPH · 4 HZ</span>
+          <img src="images/finish_subdials.jpg" alt="Engine-turned subdials" />
+          <h3>Engine-Turned Subdials</h3>
+          <p>Fine concentric grooves cut on a traditional rose engine to reduce glare in direct light.</p>
+        </article>
+        <article class="finish-card">
+          <span class="finish-num">04</span>
+          <span class="finish-tag">WRIST COMFORT</span>
+          <img src="images/watch3.jpg" alt="Curved case profile" />
+          <h3>Curved Case Profile</h3>
+          <p>Down-turned lugs and mixed-finish surfaces shaped for an even balance on the wrist.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Workshop -->
+    <section id="workshop" class="workshop">
+      <div class="workshop-left">
+        <span class="eyebrow">GENEVA WORKSHOP</span>
+        <h2>Signed by the<br />watchmaker who<br />assembled it.</h2>
+        <p>We build fewer than two hundred watches a year at Rue du Rhône 42. Every movement runs through six weeks of positional timing tests before casing, and returns to the same bench whenever it requires service.</p>
+        <a href="#appointments" class="text-link">ARRANGE A SALON VISIT</a>
+      </div>
+      <div class="workshop-stats">
+        <div class="stat">
+          <span class="stat-label">ANNUAL OUTPUT</span>
+          <span class="stat-value">180 Watches</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">TIMING TOLERANCE</span>
+          <span class="stat-value">−1 / +2 Sec Per Day</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">OBSERVATORY TESTING</span>
+          <span class="stat-value">Six Weeks, Five Positions</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">ATELIER</span>
+          <span class="stat-value">Rue du Rhône 42, Geneva</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointments -->
+    <section id="appointments" class="appointments">
+      <span class="eyebrow">APPOINTMENTS</span>
+      <h2>Own the hour.</h2>
+      <p>Private appointments are hosted at our salons in Geneva, London, and Tokyo.</p>
+      <button class="btn-primary" id="bookBtn" type="button">BOOK A PRIVATE VIEWING</button>
+    </section>
+  </main>
+
+  <footer class="footer-min">
+    <span>NEXORA</span>
+    <span>Independent watchmaking in Geneva.</span>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close type="button" aria-label="Close">×</button>
+      <div class="modal-body">
+        <div class="modal-img">
+          <img id="modalImg" src="images/watch1_detail.jpg" alt="" />
+        </div>
+        <div class="modal-info">
+          <span class="ref" id="modalRef">REF. NX-101</span>
+          <h3 id="modalTitle">NEXORA I — Dress</h3>
+          <p id="modalDesc">A 38.5 mm dress watch in brushed 18k gold. Matte black lacquer dial with applied gold baton markers and manual winding.</p>
+          <div class="modal-specs">
+            <div><span>MOVEMENT</span><strong id="modalMov">Caliber NX-01 Manual</strong></div>
+            <div><span>CASE</span><strong id="modalCase">18k 3N Yellow Gold</strong></div>
+            <div><span>DIMENSIONS</span><strong id="modalDim">38.5 mm × 8.8 mm</strong></div>
+            <div><span>POWER RESERVE</span><strong id="modalPr">72 Hours</strong></div>
+          </div>
+          <div class="modal-footer">
+            <span class="price" id="modalPrice">$43,500 USD</span>
+            <button class="btn-outline" type="button">INQUIRE FOR VIEWING</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
